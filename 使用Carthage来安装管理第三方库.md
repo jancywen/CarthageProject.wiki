@@ -12,17 +12,18 @@ Carthage 只需要从 github 上下载项目即可，配置简单，使用的第
 ### 3，安装Carthage
 （1）在“终端”中运行如下命令更新 homebrew
 
-`brew update`
+    brew update
 
 （2）安装 Carthage
 
-`brew install carthage`
+    brew install carthage
 
 （3）安装完毕后执行 `carthage version` 命令可查看版本。
+    carthage version
 
 （4）以后如果需要更新Carthage版本，则执行下面命令：
 
-`brew upgrade carthage`
+    brew upgrade carthage
 
 ### 4，Carthage的使用
 （1）首先进入到工程的根目录下，创建空白的 Cartfile 文件。
@@ -62,11 +63,11 @@ Carthage 只需要从 github 上下载项目即可，配置简单，使用的第
 ### 5，修改或更新第三方组件库
 （1）如果我们项目引用的库没有改变，只是想要将这些库更新到最新版本，则执行 update 命令即可。
 
-`carthage update --platform iOS`
+    carthage update --platform iOS
 
 （2）如果要新增第三方库，或是删除原有的库。我们先编辑修改 Cartfile 文件。再执行执行 update 命令。
 
-`carthage update --platform iOS`
+    carthage update --platform iOS
 
 最后打开项目，修改 General -> Linked Frameworks and Libraries 中的库引用。 以及 Run Script 中的 input Files 里相关内容即可。 
 
